@@ -1167,6 +1167,13 @@ h5 {
   color: var(--white);
   font-size: 1.1rem;
 }
+.footer-logo-link {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.footer-logo-link:hover {
+  transform: translateY(-2px);
+}
 .footer-logo {
   width: 96px;
   height: 96px;

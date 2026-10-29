@@ -7,7 +7,9 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <img src="/images/logo.png" alt={SITE.name} className="footer-logo" width="96" height="96" />
+          <Link to="/" className="footer-logo-link" aria-label={`${SITE.name} – Home`}>
+            <img src="/images/logo.png" alt={SITE.name} className="footer-logo" width="96" height="96" />
+          </Link>
           <a href={SITE.phoneHref} className="footer-phone">
             <PhoneIcon /> {SITE.phone}
           </a>
