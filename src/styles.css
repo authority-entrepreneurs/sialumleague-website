@@ -406,8 +406,9 @@ h5 {
 .home-hero-inner {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(200px, 340px) 1fr;
-  gap: 48px;
+  grid-template-columns: minmax(200px, 340px) fit-content(600px);
+  justify-content: center;
+  gap: 56px;
   align-items: center;
 }
 .home-hero-logo {
