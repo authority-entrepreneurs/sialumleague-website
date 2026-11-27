@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
-        <div>
+        <div className="footer-brand">
           <Link to="/" className="footer-logo-link" aria-label={`${SITE.name} – Home`}>
             <img src="/images/logo.png" alt={SITE.name} className="footer-logo" width="96" height="96" />
           </Link>

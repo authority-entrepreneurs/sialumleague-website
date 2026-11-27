@@ -1,37 +1,38 @@
-import { useFormStatus } from './useFormStatus.js';
-import FormNotice from './FormNotice.jsx';
+import { useEffect } from 'react';
 
+const FORM_ID = 'IZkO2AvSFrQNutSjWQ9w';
+const EMBED_SCRIPT = 'https://link.msgsndr.com/js/form_embed.js';
+
+// LeadConnector (GoHighLevel) "Contact Us" form embed.
 export default function ContactForm() {
-  const { status, onSubmit } = useFormStatus('Contact Form');
+  useEffect(() => {
+    if (document.querySelector(`script[src="${EMBED_SCRIPT}"]`)) return;
+    const script = document.createElement('script');
+    script.src = EMBED_SCRIPT;
+    script.async = true;
+    document.body.appendChild(script);
+  }, []);
 
   return (
-    <form className="form form-dark" onSubmit={onSubmit}>
-      <div className="form-grid">
-        <label>
-          <span>First Name</span>
-          <input name="first_name" autoComplete="given-name" required />
-        </label>
-        <label>
-          <span>Last Name</span>
-          <input name="last_name" autoComplete="family-name" required />
-        </label>
-        <label>
-          <span>Email</span>
-          <input type="email" name="email" autoComplete="email" required />
-        </label>
-        <label>
-          <span>Phone Number</span>
-          <input type="tel" name="phone" autoComplete="tel" />
-        </label>
-        <label className="full">
-          <span>Message</span>
-          <textarea name="message" rows="5" required />
-        </label>
-      </div>
-      <button type="submit" className="btn btn-accent" disabled={status === 'sending'}>
-        {status === 'sending' ? 'Sending…' : 'Submit'}
-      </button>
-      <FormNotice status={status} successText="Thanks! Your message has been sent. We'll be in touch soon." />
-    </form>
+    <div className="contact-embed">
+      <iframe
+        src={`https://api.leadconnectorhq.com/widget/form/${FORM_ID}`}
+        id={`inline-${FORM_ID}`}
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-trigger-value=""
+        data-activation-type="alwaysActivated"
+        data-activation-value=""
+        data-deactivation-type="neverDeactivate"
+        data-deactivation-value=""
+        data-form-name="Contact Us"
+        data-height="758"
+        data-layout-iframe-id={`inline-${FORM_ID}`}
+        data-form-id={FORM_ID}
+        data-cookie-consent="true"
+        data-cookie-consent-provider="auto"
+        title="Contact Us"
+      />
+    </div>
   );
 }

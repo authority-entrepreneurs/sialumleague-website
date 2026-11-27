@@ -1,6 +1,5 @@
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
-import SignupForm from '../components/SignupForm.jsx';
 import { ADDITIONAL_COSTS, CONFERENCES, PAYMENT_METHODS, PAYMENT_TERMS } from '../data/league.js';
 import { SITE } from '../data/site.js';
 
@@ -50,8 +49,19 @@ export default function SignUp() {
 
       <Section variant="court" title="Sign Up!" id="register">
         <div className="signup-layout">
-          <div className="card">
-            <SignupForm />
+          <div className="card signup-cta">
+            <h3>Register Your Team</h3>
+            <p>
+              Fill out our online sign up form to reserve your team&rsquo;s spot for next season. Once it&rsquo;s
+              submitted, send payment using one of the options listed.
+            </p>
+            <a href={SITE.signupForm} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
+              Open Sign Up Form
+            </a>
+            <p className="signup-fineprint">
+              *By signing up you are agreeing to the Staten Island Alumni League Rules and Payment Structure for your
+              chosen Season Length
+            </p>
           </div>
           <aside className="card payment-card">
             <h3>Payment</h3>

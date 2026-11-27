@@ -33,9 +33,8 @@ All content lives in two files, so weekly updates don't touch any components:
 
 ## Forms
 
-The original Contact and Sign Up forms posted to WordPress. Here they POST JSON to
-`VITE_FORM_ENDPOINT` (e.g. a Formspree URL; see `.env.example`). If it isn't set, submitting
-shows the phone number and the official Google Form sign-up link instead.
+- Contact form: LeadConnector embed in `src/components/ContactForm.jsx`.
+- Team sign up: links to the Google Form in `src/data/site.js` (`signupForm`).
 
 ## Deploying
 
