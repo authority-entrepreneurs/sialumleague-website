@@ -1,7 +1,7 @@
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
+import SignUpForm from '../components/SignUpForm.jsx';
 import { ADDITIONAL_COSTS, CONFERENCES, PAYMENT_METHODS, PAYMENT_TERMS } from '../data/league.js';
-import { SITE } from '../data/site.js';
 
 export default function SignUp() {
   return (
@@ -23,7 +23,7 @@ export default function SignUp() {
                 <li><span>Games</span>{c.games} Games GTD</li>
                 <li><span>Time Slots</span>{c.slots}</li>
               </ul>
-              <a href={SITE.signupForm} target="_blank" rel="noopener noreferrer" className="btn btn-accent btn-block">
+              <a href="#register" className="btn btn-accent btn-block">
                 Sign Up
               </a>
             </article>
@@ -52,12 +52,10 @@ export default function SignUp() {
           <div className="card signup-cta">
             <h3>Register Your Team</h3>
             <p>
-              Fill out our online sign up form to reserve your team&rsquo;s spot for next season. Once it&rsquo;s
+              Fill out the sign up form below to reserve your team&rsquo;s spot for next season. Once it&rsquo;s
               submitted, send payment using one of the options listed.
             </p>
-            <a href={SITE.signupForm} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
-              Open Sign Up Form
-            </a>
+            <SignUpForm />
             <p className="signup-fineprint">
               *By signing up you are agreeing to the Staten Island Alumni League Rules and Payment Structure for your
               chosen Season Length
