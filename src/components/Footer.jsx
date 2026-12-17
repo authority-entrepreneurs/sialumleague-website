@@ -37,9 +37,9 @@ export default function Footer() {
         <div>
           <h5>Join the League</h5>
           <p>Ready for next season? Sign your team up today.</p>
-          <a href={SITE.signupShortLink} className="btn btn-accent" target="_blank" rel="noopener noreferrer">
+          <Link to="/signup" className="btn btn-accent">
             Sign Up For Next Season
-          </a>
+          </Link>
         </div>
       </div>
 

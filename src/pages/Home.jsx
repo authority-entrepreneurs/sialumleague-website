@@ -25,9 +25,9 @@ export default function Home() {
               <PhoneIcon /> Call Now: {SITE.phone}
             </a>
             <div className="hero-actions">
-              <a href={SITE.signupShortLink} className="btn btn-accent btn-lg" target="_blank" rel="noopener noreferrer">
+              <Link to="/signup" className="btn btn-accent btn-lg">
                 Sign Up For Next Season
-              </a>
+              </Link>
               <Link to="/schedule" className="btn btn-dark btn-lg">View Schedule</Link>
             </div>
           </div>
@@ -50,9 +50,9 @@ export default function Home() {
         <h2 className="section-title">Ready to Join?</h2>
         <p className="lead center">Choose the league that fits your schedule best.</p>
         <div className="center">
-          <a href={SITE.signupShortLink} className="btn btn-accent btn-lg" target="_blank" rel="noopener noreferrer">
+          <Link to="/signup" className="btn btn-accent btn-lg">
             Sign Up For Next Season
-          </a>
+          </Link>
         </div>
       </Section>
 

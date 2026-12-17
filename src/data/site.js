@@ -5,7 +5,6 @@ export const SITE = {
   shortName: 'SIAL',
   phone: '(347) 212-0084',
   phoneHref: 'tel:+13472120084',
-  signupShortLink: 'https://bit.ly/SIALsignup',
   signupForm:
     'https://docs.google.com/forms/d/1rXN26mVcLOoAf9TwootqT3VXJZups7W0HcPcoPonXk0/viewform?edit_requested=true',
   facebook: 'https://www.facebook.com/sialumnileague/',
