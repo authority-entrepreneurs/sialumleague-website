@@ -3,6 +3,11 @@
 export const SITE = {
   name: 'Staten Island Alumni League',
   shortName: 'SIAL',
+  // Live production domain: used for canonical URLs, Open Graph tags and the sitemap
+  url: 'https://www.sialumleague.com',
+  description:
+    "Staten Island Alumni League – adult men's and women's basketball leagues on Staten Island, NY. Schedules, standings, rules and team sign up.",
+  ogImage: '/images/og-image.jpg',
   phone: '(347) 212-0084',
   phoneHref: 'tel:+13472120084',
   signupForm:

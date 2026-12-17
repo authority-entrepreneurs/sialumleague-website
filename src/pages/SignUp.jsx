@@ -1,3 +1,4 @@
+import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
 import SignUpForm from '../components/SignUpForm.jsx';
@@ -6,6 +7,10 @@ import { ADDITIONAL_COSTS, CONFERENCES, PAYMENT_METHODS, PAYMENT_TERMS } from '.
 export default function SignUp() {
   return (
     <>
+      <Seo
+        title="Sign Up"
+        description="Register your team for the next Staten Island Alumni League season. Men's and women's conferences, pricing, game times and payment terms."
+      />
       <PageHero title="Sign Up" image="/images/court.jpg" />
 
       <Section variant="dark" title="Conferences">

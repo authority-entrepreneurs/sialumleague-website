@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Seo from '../components/Seo.jsx';
 import Section from '../components/Section.jsx';
 import ContactForm from '../components/ContactForm.jsx';
 import { ExternalIcon, FacebookIcon, InstagramIcon, PhoneIcon, PinIcon } from '../components/Icons.jsx';
@@ -12,9 +13,26 @@ const QUICK_LINKS = [
   { to: '/signup', label: 'Sign Up', text: 'Conferences, pricing & registration' },
 ];
 
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'SportsOrganization',
+  name: SITE.name,
+  alternateName: SITE.shortName,
+  url: `${SITE.url}/`,
+  logo: `${SITE.url}/images/logo.png`,
+  image: `${SITE.url}${SITE.ogImage}`,
+  description: SITE.description,
+  sport: 'Basketball',
+  telephone: '+1-347-212-0084',
+  areaServed: { '@type': 'City', name: 'Staten Island, NY' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Staten Island', addressRegion: 'NY', addressCountry: 'US' },
+  sameAs: [SITE.facebook, SITE.instagram],
+};
+
 export default function Home() {
   return (
     <>
+      <Seo jsonLd={JSON_LD} />
       <section className="home-hero">
         <div className="container home-hero-inner">
           <img src="/images/logo.png" alt={SITE.name} className="home-hero-logo" width="320" height="320" />
