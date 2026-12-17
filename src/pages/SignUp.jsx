@@ -28,7 +28,12 @@ export default function SignUp() {
                 <li><span>Games</span>{c.games} Games GTD</li>
                 <li><span>Time Slots</span>{c.slots}</li>
               </ul>
-              <a href="#register" className="btn btn-accent btn-block">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdwmGIBso81IhtxUK72TsSsGGULhTLlHI5ORI_enp7f3UmVig/viewform"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-accent btn-block"
+              >
                 Sign Up
               </a>
             </article>
