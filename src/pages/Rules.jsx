@@ -1,3 +1,4 @@
+import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
 import { RULES } from '../data/league.js';
@@ -5,6 +6,10 @@ import { RULES } from '../data/league.js';
 export default function Rules() {
   return (
     <>
+      <Seo
+        title="League Rules"
+        description="Staten Island Alumni League rules and regulations – college rules, jerseys, eligibility and game-day policies."
+      />
       <PageHero title="League Rules" image="/images/hero-rules.jpg" />
       <Section variant="light">
         <div className="rules">

@@ -1,3 +1,4 @@
+import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
 import DataTable from '../components/DataTable.jsx';
@@ -35,6 +36,10 @@ const COLUMNS = [
 export default function Standings() {
   return (
     <>
+      <Seo
+        title="Standings"
+        description="Current Staten Island Alumni League standings – wins, losses, points for and against across every division."
+      />
       <PageHero title="Standings" image="/images/hero-standings.jpg" />
       <Section variant="light">
         <p className="table-hint">Tap a column header to sort.</p>

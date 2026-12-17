@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
 import { PinIcon } from '../components/Icons.jsx';
@@ -17,6 +18,10 @@ function Venue({ id }) {
 export default function Schedule() {
   return (
     <>
+      <Seo
+        title="Schedule"
+        description="This week's Staten Island Alumni League basketball schedule – game times, gyms and referees for every division."
+      />
       <PageHero title="Schedule" image="/images/hero-schedule.jpg" />
 
       <Section variant="dark" title="Past Results" className="compact">

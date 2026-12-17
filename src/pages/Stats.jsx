@@ -1,3 +1,4 @@
+import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Section from '../components/Section.jsx';
 import DataTable from '../components/DataTable.jsx';
@@ -15,6 +16,10 @@ const rows = PPG_LEADERS.map((p, i) => ({ ...p, rank: i + 1 }));
 export default function Stats() {
   return (
     <>
+      <Seo
+        title="Stats"
+        description="Staten Island Alumni League player stats – points-per-game leaders and teams."
+      />
       <PageHero title="Stats" image="/images/hero-schedule.jpg" />
       <Section variant="light">
         <div className="table-block narrow">
